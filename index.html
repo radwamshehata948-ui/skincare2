@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velora</title>
+    <link rel="icon" type="img/png" href="img/icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Isometra&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap" rel="stylesheet">
+    <link  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/14.2.0/swiper-bundle.css" integrity="sha512-lZuYn1nIUGLk0a1UigT2YvdY3gux5InRGr/CUJCceLe/SP0he7OVcqxL6wH0UgCpzq49LSb2cT2xc6gOqok7mA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+      <link rel="stylesheet" href="./css/style.css">
+     <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+     <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+
+     <style>
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        font-size: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       
+      }
+
+      /* .swiper-slide .img{
+        display: block;
+        width:100%;
+        height: 100%;
+       
+      } */
+    </style>
+    </head>
+<body>
+ <!-- navbar -->
+
+ <nav class="navbar">
+    <div id="open-cart" class="icon-crad">
+          <i class="fa-solid fa-cart-shopping fa-2x"></i>
+          <span id="cart-count">0</span>
+      </div>
+  <div class="nav-brand">velora</div>
+  <div class="nav-items">
+    <div class="nav-links">
+       <button id="menu-close-button" class="fa-solid fa-xmark"></button>
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <div class="dropdown-item">
+        <button class="drop-btn" class="fa-solid fa-chevron-down" href="#cosmatices">cosmatices</button>
+        <ul class="dropdown-menu">
+          <a class="item-dropdown" href="#skincare">skincare</a>
+          <a class="item-dropdown" href="#favorite-product">favorite product</a>
+          <a class="item-dropdown" href="#best-siller">Best Siller</a>
+        </ul>
+      </div>
+    </div>
+     <button id="menu-open-button" class="fas fa-bars"></button> 
+  </div>
+ 
+</nav>
+
+ <!-- hero-section -->
+  <header>
+    <div class="hero-section" >
+      <div class="hero-container" id="home">
+         <div class="title-section">
+            <h3> natural skincare for brighter you</h3>
+            <h1> real ingredients 
+              real results
+            </h1>
+            <h4>clean,effective skincare designed to bring out
+              your natural glow. because healthy skin
+              is always in.
+            </h4>
+             <!-- From Uiverse.io by vinodjangid07 --> 
+<button class="btn-header">
+ Shop now
+ <svg class="cartIcon" viewBox="0 0 576 512"><path d="M0 24C0 10.7 10.7 0 24 0H69.5c22 0 41.5 12.8 50.6 32h411c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3H170.7l5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5H488c13.3 0 24 10.7 24 24s-10.7 24-24 24H199.7c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5H24C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"></path></svg>
+</button>
+          </div> 
+             
+          </div>
+      </div>
+  </header>
+
+ <!-- about -->
+ <section>
+  <div class="container " id="about">
+   <div class="info">
+    <div class="imgs">
+      <div class="img1">
+       <img src="./img/info1.jpg" alt="">
+      </div>
+      <div class="img2">
+       <img src="./img/info2.jpg" alt="">
+      </div>
+    </div>
+    <div class="text-content">
+       <h2> skincare , simplified.</h2>
+    <p class="title-about">Discover our carefully selected skincare products, made to keep your skin feeling fresh, soft, and healthy.
+From gentle cleansers and refreshing toners to nourishing creams and serums, we have everything your skin needs.
+Each product is chosen to provide effective care while keeping your daily routine simple and enjoyable.Take a moment for yourself and give your skin the care it deserves every day.
+Glow with confidence and make skincare a beautiful part of your routine.
+    </p>
+    </div>
+</div>
+  </div>
+ </section>
+
+ <!-- Discover -->
+
+  <section>
+    <div class="proudect-slide" id="Skin Care">
+    <div class="container" >
+      <div class="title-to-discover">
+        <h2>skincare for every routine</h2>
+      </div>
+      <!-- cleanser-section  -->
+<div class="dicover" id="skincare">
+<a href="./cleanser.html" class="slid-link">
+   <div class="slids">
+    <div class="category-items" data-target="cleansers">
+      <div class="img">
+        <img src="./img/pic1.jpg" alt="">
+      </div>
+      <div class="Info-proudect">
+        <h5>cleansers</h5>
+        <h6>clean gently, reveal fresh skin</h6>
+      </div>
+    </div>
+  </div>
+</a>
+<!-- moisturizer-section -->
+<a href="./mosrtizers.html"class="slid-link">
+  <div class="slids">
+    <div class="category-items">
+      <div class="img">
+        <img src="./img/pic2.jpg" alt="">
+      </div>
+      <div class="Info-proudect">
+        <h5>moisturizers</h5>
+        <h6>hydrate and nourish deeply</h6>
+      </div>
+    </div>
+  </div>
+</a>
+<!-- serums-section -->
+<a href="./serums.html" class="slid-link">
+  <div class="slids">
+    <div class="category-items">
+      <div class="img">
+        <img src="./img/pic3.jpg" alt="">
+      </div>
+      <div class="Info-proudect">
+        <h5>serums</h5>
+        <h6>target, treat, transform</h6>
+      </div>
+    </div>
+  </div>
+</a>
+<!-- sunscreens-section -->
+ <a href="./sunscreen.html" class="slid-link">
+   <div class="slids">
+    <div class="category-items">
+      <div class="img">
+        <img src="./img/pic4.jpg" alt="">
+      </div>
+      <div class="Info-proudect">
+         <h5>sunscreens</h5>
+            <h6>everyday protection</h6>
+      </div>
+    </div>
+  </div>
+ </a>
+  <!-- face mask-section -->
+   <a href="./facemask.html"  class="slid-link">
+    <div class="slids">
+    <div class="category-items">
+      <div class="img">
+        <img src="./img/pic5.jpg" alt="">
+      </div>
+      <div class="Info-proudect">
+        <h5>face masks</h5>
+            <h6>detox and rejuvenate</h6>
+      </div>
+    </div>
+  </div>
+   </a>
+   <!-- skincare kits-section -->
+    <a href="./skincarekits.html" class="slid-link">
+       <div class="slids">
+    <div class="category-items">
+      <div class="img">
+        <img src="./img/pic6.jpg" alt="">
+      </div>
+      <div class="Info-proudect">
+        <h5>skincare kits</h5>
+            <h6>detox and rejuvenate </h6>
+      </div>
+    </div>
+  </div>
+    </a>
+</div>
+</div>
+</div>
+</section>
+
+  <!-- swiper-section-->
+   <section>
+   
+    <div class="container my-5" id="Favorites proudect">
+       <p>Shop Our Favorites proudect</p>
+        <div class="swiper mySwiper2">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+             <img src="./img/swiper1.jpg" alt="" >
+             <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a> 
+            </div>
+          <div class="info-proudect">
+            <h5>Beauty of Joseon Glow Serum</h5>
+            <div class="price">$10</div>
+          </div> 
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+           <img src="./img/swiper2.jpg" alt="">
+             <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a> 
+            </div>
+          <div class="info-proudect">
+            <h5>Dr. Althea 345 Relief Cream</h5>
+            <div class="price">$13</div>
+          </div> 
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+               <img src="./img/swiper3.jpg" alt="">
+               <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a> 
+            </div>
+          <div class="info-proudect">
+            <h5>COSRX The Retinol 0.3 Cream</h5>
+            <div class="price">$14</div>
+          </div> 
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+              <img src="./img/swiper4.jpg" alt="">
+             <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a>  
+            </div>
+          <div class="info-proudect">
+            <h5> Collagen Elastic eye Cream</h5>
+            <div class="price">$11</div>
+          </div> 
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+              <div class="img">
+                 <img src="./img/swiper5.jpg" alt="">
+              <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a> 
+              </div>
+            </div>
+          <div class="info-proudect">
+            <h5>ordinary Serum</h5>
+            <div class="price">$16</div>
+          </div> 
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+            <img src="./img/swiper6.jpg" alt="">
+                <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a> 
+            </div>
+          <div class="info-proudect">
+            <h5>COSRX Low pH  Gel Cleanser</h5>
+            <div class="price">$20</div>
+          </div> 
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+              <img src="./img/swiper7.jpg" alt="">
+              <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a> 
+            </div>
+            
+          <div class="info-proudect">
+            <h5>Medicube PDRN red Peptide Serum</h5>
+            <div class="price">$15</div>
+          </div> 
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="slider1">
+            <div class="img">
+            <img src="./img/swiper8.jpg" alt="">
+              <a class="show"><i class="fa-solid fa-cart-shopping"></i> shop now </a>  
+            </div>
+            
+          <div class="info-proudect">
+            <h5> Anti-Blemish Serum</h5>
+            <div class="price">$17</div>
+          </div> 
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    </div>
+   </section>
+
+<!-- panner-section -->
+<section>
+  <div class="sale-panner">
+    <div class="image-panner">
+      <img src="img/panner.jpg" alt="">
+      <div class="pannrt-title">
+        <h3>spring beauty sale</h3>
+        <h2>up to 30% off</h2>
+        <div class="sale-content">spring Renewal. refresh your skincare
+with botanical blends and citrus-infused
+formulas.limited time offer this season
+randiant skin awaits.
+        </div>
+        <button class="sale-button"> shop now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- cards -->
+ <section>
+    <div class="container">
+       <div class="grid-card">
+      <div class="main-titel">
+        <h3 class="main">Skincare that performs
+         like a laboratory
+         feels like a ritual.</h3>
+      </div>
+     <div class="row">
+      <div class="col-lg-4">
+         <div class="cards">
+        <div class="card-main-text">
+         <h3>Luminous Glow</h3></div>
+         <div class="card-info">
+          <h4></h4>Designed to reveal natural radiance with continuous hydration </div>
+      </div>
+     </div>
+      <div class="col-lg-4">
+         <div class="cards">
+        <div class="card-main-text">
+         <h3>Clear Complexion</h3></div>
+         <div class="card-info">
+          <h4></h4>Formulated to balance and refine texture and refine pores </div>
+      </div>
+     </div>
+      <div class="col-lg-4">
+         <div class="cards">
+        <div class="card-main-text">
+         <h3>Deep Hydration</h3></div>
+         <div class="card-info">
+          <h4></h4>Lightweight moisture that sinks into skin for long-lasting dewiness </div>
+      </div>
+     </div>
+      <div class="col-lg-4">
+         <div class="cards">
+        <div class="card-main-text">
+         <h3>ClinicallyInspired</h3></div>
+         <div class="card-info">
+          <h4></h4>Effective formulas derived from advanced skin research for skin </div>
+      </div>
+     </div>
+      <div class="col-lg-4">
+         <div class="cards">
+        <div class="card-main-text">
+         <h3>Visible Renewal</h3></div>
+         <div class="card-info">
+          <h4></h4>Formulated to enhance firmness for smoother tone and texture </div>
+      </div>
+     </div>
+      <div class="col-lg-4">
+         <div class="cards">
+        <div class="card-main-text">
+         <h3>NaturallySourced</h3></div>
+         <div class="card-info">
+          <h4></h4>Clean botanicals derived from sustainable plant source. </div>
+      </div>
+     </div>
+    </div>  
+    </div>
+  </div>
+  </section>
+  <!--  -->
+
+
+ <!-- best siller-section -->
+  <section>
+    <div class="container" id="best siller">
+      <p>best siller</p>
+     
+           <div class="row">
+            <div class="col- 12 col-md-4">
+               <div class="siller">
+                <div class="img">
+                  <img src="./img/siller1.jpg" alt="">
+                   <a class="show"><i class="fa-brands fa-opencart"></i> shop now </a>
+                </div>
+                 <div class="siller-proudect">
+            <h5>Beauty of Joseon Glow Serum</h5>
+            <div class="price">$12</div>
+          </div> 
+            
+                 </div>
+            </div>
+            <div class="col- 12 col-md-4">
+               <div class="siller">
+                <div class="img">
+                  <img src="./img/siller2.jpg" alt="">
+                   <a class="show"><i class="fa-brands fa-opencart"></i> shop now </a>
+                </div>
+                 <div class="siller-proudect">
+            <h5>Beauty of Joseon Glow Serum</h5>
+            <div class="price">$11</div>
+          </div> 
+            
+                 </div>
+            </div>
+            <div class="col- 12 col-md-4">
+               <div class="siller">
+                <div class="img">
+                  <img src="./img/siller3.jpg" alt="">
+                   <a class="show"><i class="fa-brands fa-opencart"></i> shop now </a>
+                </div>
+                 <div class="siller-proudect">
+            <h5>Beauty of Joseon Glow Serum</h5>
+            <div class="price">$10</div>
+          </div> 
+            
+                 </div>
+            </div>
+            </div>
+          
+           </div>
+       <a href="bestsiller.html" class="slid-link">
+        <button class="best-siller">
+           view all products
+  <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+    <path
+      fill-rule="evenodd"
+      d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+      clip-rule="evenodd"
+    ></path>
+  </svg>
+        </button>
+ 
+  </a>
+  </section>
+
+  <!-- footer -->
+  <footer>
+  <div class="cover">
+    <div class="image">
+      <img src="./img/cover.jpg" alt=""> 
+       <div class="log">
+       <a class="brand" href="#">velora</a>
+       <p class="title-footer">Discover our carefully selected skincare products, made to keep your skin feeling fresh, soft, and healthy.
+From gentle cleansers and refreshing toners to nourishing creams and serums, we have everything your skin needs.
+</p>
+<div class="ul-links">
+  <ul>
+     <li><a href="#home" id="home">home</a></li>
+    <li><a href="#about" id="about">about</a></li>
+    <li> <a href="#best siller" id="best siller">bestsiller</a></li>
+    <li><a href="#skincare" id="skincare">skincare</a></li>
+  </ul>
+</div>
+<div class="contact">
+  <i class="fa-brands fa-facebook  fa-2x"></i>
+  <i class="fa-brands fa-instagram fa-2x"></i>
+  <i class="fa-brands fa-tiktok fa-2x "></i>
+  <i class="fa-brands fa-whatsapp fa-2x "></i>
+</div>
+    </div>
+
+    </div>
+  </div>
+ 
+
+  </footer>
+    
+<!-- sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-close">
+    <i class="fa-solid fa-close"></i>
+     </div>
+    <div class="cart-product">
+      <h3>my cart</h3>
+      <div class="cart-items"></div>
+     <!-- <button class="remove"><i class="fa-solid fa-xmark"></i> </button>  -->
+    </div>
+    <div class="sidebar-footer">
+      <div class="total-amount">
+        <h5>total</h5>
+        <div class="cart-total">$0.00</div>
+      </div>
+      <button class="check">checkout</button>
+   
+  </div>
+ </div>
+
+
+
+
+
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+ <script src="js/pro.js"></script>
+  </body>
+</html>
